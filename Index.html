@@ -1,0 +1,759 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sowmya | From Ritesh ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --bg: #100d18;
+    --panel: #1c1727;
+    --pink: #f3a5c5;
+    --gold: #e9c99a;
+    --muted: #bdb2c6;
+    --white: #fff9fc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+      radial-gradient(ellipse at 15% 15%, #733e7038, transparent 40%),
+      radial-gradient(ellipse at 85% 65%, #b16a8730, transparent 42%);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    background: #100d18d9;
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid #ffffff10;
+}
+
+.brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: var(--pink);
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: #d5cad9;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--pink);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    padding: 140px 20px 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 850px;
+    animation: appear 1.3s ease;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 11px;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 9vw, 90px);
+    line-height: 1.15;
+    font-weight: 600;
+}
+
+.hero h1 span {
+    color: var(--pink);
+    font-style: italic;
+}
+
+.hero-text {
+    max-width: 570px;
+    margin: 25px auto 0;
+    color: var(--muted);
+    line-height: 2;
+    font-size: 15px;
+}
+
+.primary-btn {
+    display: inline-flex;
+    margin-top: 38px;
+    padding: 15px 32px;
+    border: 1px solid #f3a5c5a0;
+    border-radius: 40px;
+    color: var(--white);
+    background: linear-gradient(120deg, #a94c7d, #76436f);
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: .3s;
+    box-shadow: 0 10px 40px #a94c7d30;
+}
+
+.primary-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 45px #a94c7d60;
+}
+
+.hero-flower {
+    display: block;
+    font-size: 36px;
+    margin-top: 38px;
+    animation: float 4s ease-in-out infinite;
+}
+
+/* COMMON SECTION */
+
+section {
+    padding: 110px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading small {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 10px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 47px);
+    margin-top: 15px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    margin-top: 14px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* SPECIAL CARD */
+
+.friendship-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 65px 35px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(145deg, #292035, #191522);
+    border: 1px solid #dca9c33d;
+    border-radius: 28px;
+    box-shadow: 0 25px 80px #00000050;
+}
+
+.friendship-card::before,
+.friendship-card::after {
+    content: "✦";
+    position: absolute;
+    color: var(--gold);
+    font-size: 24px;
+    opacity: .6;
+}
+
+.friendship-card::before {
+    top: 25px;
+    left: 30px;
+}
+
+.friendship-card::after {
+    bottom: 25px;
+    right: 30px;
+}
+
+.card-flower {
+    font-size: 65px;
+    display: inline-block;
+    animation: float 4s ease-in-out infinite;
+}
+
+.friendship-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 39px;
+    color: var(--pink);
+    margin: 20px 0;
+}
+
+.friendship-card p {
+    max-width: 550px;
+    margin: auto;
+    color: #d8cddd;
+    line-height: 2.1;
+    font-size: 15px;
+}
+
+.card-signature {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-top: 30px;
+}
+
+/* VALUES */
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.value-card {
+    padding: 38px 25px;
+    background: #ffffff08;
+    border: 1px solid #ffffff12;
+    border-radius: 20px;
+    text-align: center;
+    transition: .4s;
+}
+
+.value-card:hover {
+    transform: translateY(-9px);
+    border-color: #f3a5c566;
+    background: #ffffff10;
+}
+
+.value-icon {
+    font-size: 35px;
+    margin-bottom: 22px;
+}
+
+.value-card h3 {
+    color: var(--pink);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 14px;
+}
+
+.value-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* QUOTE */
+
+.quote-section {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(90deg, #5e34512c, #9e59721c, #5e34512c);
+}
+
+.quote-mark {
+    font-family: 'Playfair Display', serif;
+    font-size: 75px;
+    color: var(--gold);
+    line-height: 1;
+}
+
+.quote-section blockquote {
+    max-width: 750px;
+    margin: 20px auto;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 38px);
+    line-height: 1.6;
+    color: #f7eaf2;
+}
+
+.quote-section p {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+/* MESSAGE */
+
+.message-box {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    padding: 48px 30px;
+    background: #ffffff08;
+    border: 1px solid #ffffff17;
+    border-radius: 25px;
+}
+
+.message-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: var(--pink);
+    margin-bottom: 25px;
+}
+
+.message-box p {
+    color: #d7cbdc;
+    line-height: 2.1;
+    font-size: 14px;
+}
+
+.signature {
+    display: block;
+    margin-top: 22px;
+    color: var(--pink);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.surprise-btn {
+    margin-top: 30px;
+    padding: 15px 32px;
+    background: transparent;
+    color: var(--pink);
+    border: 1px solid var(--pink);
+    border-radius: 40px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.surprise-btn:hover {
+    background: var(--pink);
+    color: #241426;
+}
+
+#surprise {
+    display: none;
+    margin-top: 28px;
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    line-height: 1.8;
+    animation: appear .8s ease;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    border-top: 1px solid #ffffff12;
+    color: #9e91a5;
+    font-size: 12px;
+    line-height: 2;
+}
+
+footer span {
+    color: var(--pink);
+}
+
+/* PARTICLES */
+
+.particle {
+    position: fixed;
+    bottom: -40px;
+    pointer-events: none;
+    z-index: 5;
+    animation: rise linear forwards;
+}
+
+@keyframes rise {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+    15% {
+        opacity: .8;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(300deg);
+        opacity: 0;
+    }
+}
+
+/* REVEAL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .9s ease, transform .9s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-12px) rotate(5deg);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .brand {
+        font-size: 19px;
+    }
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    section {
+        padding: 85px 6%;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .friendship-card {
+        padding: 50px 23px;
+    }
+
+    .friendship-card h2 {
+        font-size: 32px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+    <div class="brand">Sowmya <span>✦</span></div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#friendship">Friendship</a>
+        <a href="#message">Message</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+    <div class="hero-content">
+
+        <div class="eyebrow">A small gesture of friendship</div>
+
+        <h1>
+            For Someone<br>
+            <span>Wonderful.</span>
+        </h1>
+
+        <p class="hero-text">
+            Not every special person needs a special occasion.
+            Sometimes, a simple gesture is enough to remind
+            someone how wonderful they are.
+            This little creation is dedicated to you, Sowmya.
+        </p>
+
+        <a href="#friendship" class="primary-btn">
+            Explore This Little Surprise &nbsp; →
+        </a>
+
+        <span class="hero-flower">🌸</span>
+    </div>
+</header>
+
+<!-- FRIENDSHIP CARD -->
+
+<section id="friendship">
+
+    <div class="section-heading reveal">
+        <small>A note for you</small>
+        <h2>A Beautiful Friendship</h2>
+        <p>Some connections make ordinary moments memorable.</p>
+    </div>
+
+    <div class="friendship-card reveal">
+
+        <div class="card-flower">🌷</div>
+
+        <h2>Dear Sowmya,</h2>
+
+        <p>
+            You deserve happiness, kindness, and all the beautiful
+            things life has to offer.
+
+            Keep your smile bright, your dreams big,
+            and your heart full of positivity.
+
+            May every new day bring you another reason to smile.
+            Never stop being the wonderful person you are.
+        </p>
+
+        <div class="card-signature">
+            With best wishes,<br>
+            Ritesh ❤️
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FRIENDSHIP VALUES -->
+
+<section>
+
+    <div class="section-heading reveal">
+        <small>The little things</small>
+        <h2>What Makes Life Beautiful?</h2>
+        <p>Three simple things worth celebrating.</p>
+    </div>
+
+    <div class="values-grid">
+
+        <div class="value-card reveal">
+            <div class="value-icon">☀️</div>
+            <h3>Happiness</h3>
+            <p>
+                A positive heart can turn even the simplest
+                moments into something beautiful.
+            </p>
+        </div>
+
+        <div class="value-card reveal">
+            <div class="value-icon">🤝</div>
+            <h3>Friendship</h3>
+            <p>
+                True friendship is built on respect,
+                understanding, and kindness.
+            </p>
+        </div>
+
+        <div class="value-card reveal">
+            <div class="value-icon">🌟</div>
+            <h3>Dreams</h3>
+            <p>
+                Keep believing in yourself and never stop
+                working towards your dreams.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- QUOTE -->
+
+<div class="quote-section reveal">
+
+    <div class="quote-mark">“</div>
+
+    <blockquote>
+        Some people make the world a little brighter
+        simply by being themselves.
+    </blockquote>
+
+    <p>A THOUGHT FOR YOU, SOWMYA</p>
+
+</div>
+
+<!-- PERSONAL MESSAGE -->
+
+<section id="message">
+
+    <div class="section-heading reveal">
+        <small>One final thing</small>
+        <h2>A Little Message</h2>
+        <p>A small surprise, created especially for this friendship.</p>
+    </div>
+
+    <div class="message-box reveal">
+
+        <h2>Hey Sowmya! 💌</h2>
+
+        <p>
+            This website may be made with code,
+            but the thought behind it is simple.
+
+            I just wanted to create something different
+            and make you smile.
+
+            Stay happy, stay confident, enjoy every moment,
+            and keep moving towards your dreams.
+
+            Wishing you endless happiness and success!
+        </p>
+
+        <span class="signature">
+            With friendship,<br>
+            Ritesh ❤️
+        </span>
+
+        <button class="surprise-btn" onclick="showSurprise()">
+            Reveal Your Final Surprise ✨
+        </button>
+
+        <div id="surprise">
+            You are amazing. Keep shining! 🌸
+            <br>
+            Best wishes, Sowmya! ❤️
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    A little website made with creativity and friendship.
+    <br>
+    Designed with ❤️ by <span>Ritesh</span>
+    <br>
+    Especially for Sowmya 🌸
+</footer>
+
+<script>
+
+// FLOATING DECORATIONS
+
+const symbols = ["✦", "♡", "🌸", "✨"];
+
+function createParticle() {
+    const particle = document.createElement("div");
+
+    particle.className = "particle";
+
+    particle.textContent =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+    particle.style.left = Math.random() * 100 + "vw";
+    particle.style.fontSize = (13 + Math.random() * 15) + "px";
+
+    const duration = 6 + Math.random() * 5;
+
+    particle.style.animationDuration = duration + "s";
+
+    document.body.appendChild(particle);
+
+    setTimeout(() => particle.remove(), duration * 1000);
+}
+
+setInterval(createParticle, 1100);
+
+
+// REVEAL ON SCROLL
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+
+// FINAL SURPRISE
+
+function showSurprise() {
+    const surprise = document.getElementById("surprise");
+
+    surprise.style.display = "block";
+
+    surprise.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+    });
+}
+
+</script>
+
+</body>
+</html>
